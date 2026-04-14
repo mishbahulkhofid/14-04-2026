@@ -1,0 +1,83 @@
+body {
+    background-color: #a0a0a0;
+}
+/* Mobile */
+.container {
+   display: grid;
+   min-height: 100vh;
+   width: 100%;
+   grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "iklan"
+      "footer";
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    text-align: center;
+
+    
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .container {
+        display: grid;
+        grid-template-areas: 
+        "header header"
+        "nav main"
+        "iklan iklan"
+        "footer footer";
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-columns: 200px 1fr;
+        gap: 10px;
+    }
+
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .container {
+        grid-template-areas: 
+        "header header header"
+        "nav main iklan"
+        "footer footer footer";
+        grid-template-columns: 200px 1fr 200px;
+        grid-template-rows: auto 1fr auto auto;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+header{
+    grid-area: header;
+    background-color: #ff0000;
+    gap: 10px;
+
+}
+
+.nav{
+    grid-area: nav;
+    background-color: rgb(0, 255, 42);
+    gap: 10px;
+
+}
+.main{
+    grid-area: main;
+    background-color: rgb(0, 4, 255);
+    gap: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+.iklan{
+    grid-area: iklan;
+    background-color: rgb(153, 0, 255);
+    gap: 10px;
+
+}
+.footer{
+    grid-area: footer;
+    background-color: rgb(229, 255, 0);
+    gap: 10px;
+
+}   
